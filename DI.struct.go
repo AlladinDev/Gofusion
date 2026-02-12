@@ -1,3 +1,4 @@
+// Package structs provides struct definitions for dependency injection and module management.
 package structs
 
 import "reflect"
